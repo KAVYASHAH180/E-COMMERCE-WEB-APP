@@ -1,0 +1,1 @@
+import{t as e}from"./Empty-C_oJqCh7.js";import{t}from"./vendor-CyqS3yNU.js";var n=t();function r(){return(0,n.jsx)(e,{title:`Page not found`,to:`/`,action:`Go to home`,children:`The address may be mistyped.`})}export{r as default};

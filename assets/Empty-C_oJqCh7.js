@@ -1,0 +1,1 @@
+import{i as e,t}from"./vendor-CyqS3yNU.js";var n=t();function r({title:t,children:r,action:i=`Browse products`,to:a=`/shop`}){return(0,n.jsxs)(`div`,{className:`wrap empty`,children:[(0,n.jsx)(`h1`,{children:t}),(0,n.jsx)(`p`,{children:r}),(0,n.jsx)(e,{className:`btn`,to:a,children:i})]})}export{r as t};
